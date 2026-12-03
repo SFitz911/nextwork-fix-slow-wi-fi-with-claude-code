@@ -1,0 +1,39 @@
+## baseline (desk)
+run 1/3: 12.1 Mbps
+run 2/3: 12.0 Mbps
+run 3/3: 12.1 Mbps
+
+==============================================
+=   before (desk): 12.1 Mbps (median of 3)   =
+==============================================
+
+## experiment 1: 2.4 GHz radio mode 802.11b/g -> All (b/g/n/ax)
+{"field":"mode_24ghz","before":"802.11b/g","requested":"All (b/g/n/ax)","read_back":"All (b/g/n/ax)","ok":true}
+run 1/3: 39.7 Mbps
+run 2/3: 39.7 Mbps
+run 3/3: 39.7 Mbps
+
+===========================================================
+=   exp1 radio mode all (desk): 39.7 Mbps (median of 3)   =
+===========================================================
+
+## experiment 2: 5 GHz band Disabled -> Enabled
+{"field":"band_5ghz","before":"Disabled","requested":"Enabled","read_back":"Enabled","ok":true}
+run 1/3: 402.4 Mbps
+run 2/3: 402.3 Mbps
+run 3/3: 402.6 Mbps
+
+=====================================================
+=   exp2 5ghz on (desk): 402.4 Mbps (median of 3)   =
+=====================================================
+
+## experiment 3: 2.4 GHz channel 6 -> Auto
+{"field":"channel_24ghz","before":"6","requested":"Auto","read_back":"Auto","ok":true}
+run 1/3: 402.4 Mbps
+run 2/3: 402.4 Mbps
+run 3/3: 402.4 Mbps
+
+==========================================================
+=   exp3 channel auto (desk): 402.4 Mbps (median of 3)   =
+==========================================================
+

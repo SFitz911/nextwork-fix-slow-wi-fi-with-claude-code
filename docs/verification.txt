@@ -1,0 +1,6 @@
+$ python3 -m py_compile tools/wifi_meter.py lab/radio_model.py lab/router_app.py && node --check tools/router_session.mjs && python3 -c "import csv,statistics as s;r=list(csv.DictReader(open('wifi-results.csv')));m=lambda l:s.median(float(x['download_mbps']) for x in r if x['label']==l);assert len(r)==21;assert m('before (desk)')<15<m('exp1 radio mode all (desk)')<50<m('exp2 5ghz on (desk)');assert m('after (bedroom)')<m('bedroom channel auto');print('medians',m('before (desk)'),m('exp2 5ghz on (desk)'),m('after (bedroom)'),m('bedroom channel auto'))" && test $(ls backups/*.json | wc -l) -eq 2 && test $(grep -c '\"ok\":true' docs/experiments-run.txt docs/secret-mission-run.txt | awk -F: '{s+=$2} END {print s}') -eq 7 && echo WIFI OK
+
+medians 12.1 402.4 21.9 33.7
+WIFI OK
+
+[exit code 0]

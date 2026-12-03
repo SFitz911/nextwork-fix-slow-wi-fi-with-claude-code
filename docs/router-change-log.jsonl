@@ -1,0 +1,7 @@
+{"field": "mode_24ghz", "old": "802.11b/g", "new": "All (b/g/n/ax)"}
+{"field": "band_5ghz", "old": "Disabled", "new": "Enabled"}
+{"field": "channel_24ghz", "old": "6", "new": "Auto"}
+{"field": "channel_24ghz", "old": "Auto", "new": "6"}
+{"field": "channel_24ghz", "old": "6", "new": "Auto"}
+{"field": "band_5ghz", "old": "Enabled", "new": "Disabled"}
+{"field": "band_5ghz", "old": "Disabled", "new": "Enabled"}

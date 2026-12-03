@@ -1,0 +1,13 @@
+{
+  "model": "LabNet AX1800",
+  "firmware": "1.4.2",
+  "wireless": {
+    "band_5ghz": "Disabled",
+    "channel_24ghz": "6",
+    "width_24ghz": "20 MHz",
+    "mode_24ghz": "802.11b/g",
+    "channel_5ghz": "Auto",
+    "width_5ghz": "Auto",
+    "tx_power": "100%"
+  }
+}
